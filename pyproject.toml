@@ -1,0 +1,6 @@
+[project]
+name = "expense-tracker-mcp"
+version = "1.0.0"
+description = "A simple local MCP server for expenses and monthly budgets"
+requires-python = ">=3.10"
+dependencies = ["mcp==1.29.0"]
