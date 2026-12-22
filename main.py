@@ -4,7 +4,7 @@ from pathlib import Path
 from datetime import date as calendar_date
 from decimal import Decimal
 
-from mcp.server.fastmcp import FastMCP
+from fastmcp import FastMCP
 
 mcp = FastMCP(
     "Expense Tracker",
